@@ -2,7 +2,7 @@
 # OSS Audit Project
 
 ## Student Details
-Name: Arya PB  
+Name: Arya P B  
 Roll Number: 24MEI10074  
 
 ## Chosen Software
